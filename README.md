@@ -17,7 +17,7 @@
 
 I'm a software engineering student based in Vilnius, building hands-on experience in backend development and algorithm design. I enjoy turning complex problems into clean, working code — from image processing algorithms to web-based text analysis tools.
 
-- 🔭 Currently building: text analysis web apps & image transformation tools
+- 🔭 Currently building: finance trackers, CLI data tools & image processing apps
 - 🌱 Deepening skills in: **C++**, **MySQL**, **system design**
 - 🤖 Experienced in AI-assisted development workflows (Claude)
 - 💼 Open to **internship opportunities** in software engineering
@@ -65,8 +65,10 @@ I'm a software engineering student based in Vilnius, building hands-on experienc
 
 | Project | Description | Stack |
 |---------|-------------|-------|
+| [**Finance Tracker**](https://github.com/Wilkoz67/finance_tracker) | Full-stack web app for personal finance — income/expenses, reports, MySQL backend | Python, Flask, MySQL |
+| [**Transaction Processor**](https://github.com/Wilkoz67/-transaction_processor) | CLI tool for financial CSV analysis — filtering, sorting, statistics, anomaly detection | C++17 |
 | [**Text Analyzer**](https://github.com/Wilkoz67/Text_Analizator) | Web app for deep text analysis — word frequency, stats, multi-format export | Python, Flask |
-| [**Image Scrambler**](https://github.com/Wilkoz67/projekt_m2) | Reversible image encryption using permutation & XOR substitution algorithms | Python, NumPy, Tkinter |
+| [**Image Scrambler**](https://github.com/Wilkoz67/projekt_m2) | Reversible image encryption using permutation & XOR substitution algorithms | Python, NumPy |
 | [**Chaos Game**](https://github.com/Wilkoz67/ChaosGameJava) | Real-time fractal attractor visualization via the Chaos Game algorithm | Java, Swing |
 
 ---
